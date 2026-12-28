@@ -63,6 +63,8 @@ Pick the way that fits you. Each takes a couple of minutes.
 | **Docker** | Mount your projects into `ghcr.io/netbka/local-commander-mcp-agent`. See [Docker](#docker). |
 | **Any other MCP client** | Run `npx -y local-commander-mcp-agent --stdio /path/to/your/projects`. See [npx](#npx). |
 
+**Using ChatGPT on your phone or working across several computers?** [Hosted Local Commander](https://localcmd.app/?utm_source=github&utm_medium=readme&utm_campaign=oss_readme) connects ChatGPT or Claude to your computers without a tunnel. Install the agent on each computer and see where each request ran. The Free plan covers up to five computers, with 12,000 calls a month starting January 1, 2027.
+
 ## Before you install
 
 <details>
