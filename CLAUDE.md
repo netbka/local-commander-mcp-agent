@@ -14,3 +14,5 @@ This explicit owner directive supersedes older project, inherited governance and
 
 Authority: the owner's explicit instruction in the 2 November 2026 Codex session to remove the Actions-verification rule, retain the Actions ban, and make agents responsible for checks and acceptance across projects under `D:\Git`.
 <!-- owner-policy-2026-11-02:end -->
+
+Where tests run (cloud, then the test host, then the local computer): follow [the owner rule in AGENTS.md](AGENTS.md#where-tests-run---owner-rule-2-january-2027).
