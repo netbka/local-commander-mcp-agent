@@ -14,3 +14,19 @@ This explicit owner directive supersedes older project, inherited governance and
 
 Authority: the owner's explicit instruction in the 2 November 2026 Codex session to remove the Actions-verification rule, retain the Actions ban, and make agents responsible for checks and acceptance across projects under `D:\Git`.
 <!-- owner-policy-2026-11-02:end -->
+
+<!-- owner-test-placement-2027-01-02:start -->
+## Where tests run - owner rule, 2 January 2027
+
+Run each test in the first environment that can run it:
+
+1. **Cloud:** ChatGPT cloud (Codex) or Claude cloud (Claude Code on the web).
+2. **The operator's private test host**, when one is configured.
+3. **The local computer**, only when neither of the above can run it.
+
+- Only the place changes. Do not add, drop, widen or weaken tests because of this rule.
+- Not every test can run remotely, but set the project up so that as many as possible run in the cloud: environment settings, setup scripts, network access and the test access and sign-in they need. Do not change the testing tools those environments provide.
+- If it is not known which of the project's tests work in the cloud, open an issue in the project, try them there, apply the settings, and record which tests run where and why the rest cannot.
+- Project limits on real data, production secrets, browsers and devices still apply. "Locally" in older rules means outside GitHub Actions, which stay banned.
+- Report where each run went, the exact commit and the actual result. A refused, queued or unfinished run is not a pass.
+<!-- owner-test-placement-2027-01-02:end -->
